@@ -14,18 +14,18 @@ display:flex
 ### flex-direction
 
 column:
-![column]([img]https://upload.cc/i1/2018/05/09/Z93BXC.jpg[/img])
+![column](https://upload.cc/i1/2018/05/09/Z93BXC.jpg)
 row:
-![row]([img]https://upload.cc/i1/2018/05/09/rnjiRZ.jpg[/img])
+![row](https://upload.cc/i1/2018/05/09/rnjiRZ.jpg)
 
 ### justify-content 資料流的對齊
 
 flex-start   
 
-![flex-start]([img]https://upload.cc/i1/2018/05/09/cNKuwH.jpg[/img])
+![flex-start](https://upload.cc/i1/2018/05/09/cNKuwH.jpg)
 
 center
-![center]([img]https://upload.cc/i1/2018/05/09/0DrWuc.jpg[/img])
+![center](https://upload.cc/i1/2018/05/09/0DrWuc.jpg)
 
  flex-end
 ![flex-end](https://upload.cc/i1/2018/05/09/r7GVw4.jpg)
